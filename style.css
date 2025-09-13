@@ -1,0 +1,1716 @@
+body {
+    margin: 0;
+}
+
+.nav1 {
+    position: fixed;
+    background-color: #131921;
+    display: flex;
+    height: 60px;
+    width: 100vw;
+    margin-top: 0px;
+    top: 0px;
+    z-index: 5;
+}
+
+.img1{
+    height: 40px;
+    position: relative;
+    top: 8px;
+    left: 14px;
+    padding: 2px;
+}
+
+.img1:hover{
+    outline: solid white 1px;
+}
+
+.div2{
+    position: relative;
+    top: 8px;
+    left: 14px;
+    margin-left: 10px;
+    height: 45px;
+    width: 240px
+}
+
+.div2:hover{
+    outline: solid rgb(255, 255, 255) 1px;
+}
+
+.img2{
+    position: relative;
+    top: 18px;
+    height: 20px;
+    
+}
+
+.span1{
+    position: relative;
+    color: #AEA7BC;
+}
+
+.span2{
+    position: relative;
+    color: white;
+    font-weight: bold;
+    padding-left: 24px;
+}
+
+.search-bar{
+    display: flex;
+    height: 45px;
+    width: 695px;
+    position: relative;
+    top: 8px;
+    left: 20px;
+}
+
+.all-dropdown{
+    position: relative;
+    padding-left: 9px;
+    padding-right: 4px;
+    height: 100%;
+    width: 50px;
+    background-color: #E6E6E6;
+    color: #4f5756;
+    border-radius: 6px 0px 0px 6px;
+}
+
+.all-dropdown:hover{
+    background-color: rgb(192, 189, 189);
+    color: black;
+}
+
+.input-bar{
+    position: relative;
+    height: 40px;
+    width: 585px;
+}
+
+.search-icon{
+    position: relative;
+    top: 0.3px;
+    height: 45px;
+    width: 52px;
+    background-color: #FEBD69;
+    border-radius: 0px 6px 6px 0px;
+}
+
+.search-icon:hover{
+    background-color: #faae4a;
+}
+
+.region{
+    position: relative;
+    top: 8px;
+    left: 45px;
+    height: 45px;
+    width: 75px;
+    
+}
+
+.region:hover{
+    outline: solid white 1px;
+}
+
+.indian-flag{
+    position: relative;
+    top: 4px;
+    left: 5px;
+    height: 15px;
+}
+
+.lang{
+    font-weight: bold;
+    position: relative;
+    top: 0px;
+    left: 3px;
+    height: 45px;
+    width: 45px;
+    padding-left: 2PX;
+    padding-right: 4px;
+    background-color: #131921;
+    border: solid 0px;
+    color: white;
+}
+
+.lang:focus{
+    outline: 0px;
+}
+
+.sign-in{
+    position: relative;
+    top: 8px;
+    left: 52px;
+    height: 45px;
+    width: 135px;
+}
+
+.sign-in:hover{
+    outline: solid white 1px;
+}
+
+.hello{
+    position: relative;
+    top: 2px;
+    left: 1px;
+    color: white;
+    font-size: 14px;
+}
+
+/* .account{
+    position: relative;
+    top: 8px;
+    left: 1px;
+    color: white;
+    font-weight: bold;
+} */
+
+.account-list{
+    position: relative;
+    top: 4px;
+    left: 0px;
+    border-color: #131921;
+    background-color: #131921;
+    color: white;
+    width: 130px;
+    font-weight: bold;
+}
+
+.account-list:focus{
+    outline: 0px;
+}
+
+.orders-returns{
+    position: relative;
+    top: 8px;
+    left: 60px;
+    height: 45px;
+    width: 70px;
+}
+
+.orders-returns:hover{
+    outline: white solid 1px;
+}
+
+.returns{
+    position: relative;
+    top: 2px;
+    left: 1px;
+    color: white;
+    font-size: 14px;
+    display: block;
+}
+
+.orders{
+    position: relative;
+    top: 5px;
+    left: 1px;
+    color: white;
+    font-weight: bold;
+}
+
+.shopping-cart{
+    position: relative;
+    top: 8px;
+    left: 70px;
+    width: 100px;
+    height: 45px;
+}
+
+.shopping-cart:hover{
+    outline: solid white 1px;
+}
+
+.cart-img{
+    position: relative;
+    top: 2px;
+    left: 6px;
+    width: 40px;
+}
+
+.cart{
+    position: relative;
+    top: 0px;
+    bottom: 2px;
+    color: white;
+    font-weight: bold;
+}
+
+.nav2{
+    position: fixed;
+    background-color: #232F3E;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    margin-top: 60px;
+    top: 0px;
+    z-index: -5;
+}
+
+.all{
+    position: relative;
+    top: 1px;
+    left: 14px;
+    height: 37px;
+    width: 60px;
+}
+
+.all:hover{
+    outline: solid white 1px;   
+}
+
+.menu{
+    position: relative;
+    padding-left: 5px;
+    top: 8px;
+    color: white;
+}
+
+.all-span{
+    color: white;
+    font-weight: bold;
+}
+
+.mx{
+    position: relative;
+    top: 1px;
+    left: 30px;
+    height: 37px;
+    width: 80px;
+}
+
+.mx:hover{
+    outline: solid white 1px;
+}
+
+.mx-player{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.sell{
+    position: relative;
+    left: 45px;
+    top: 1px;
+    height: 37px;
+    width: 35px;
+}
+
+.sell:hover{
+    outline: solid white 1px;
+}
+
+.sell-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.bestsellers{
+    position: relative;
+    left: 60px;
+    top: 1px;
+    height: 37px;
+    width: 75px;
+}
+
+.bestsellers:hover{
+    outline: solid white 1px;
+}
+
+.bestsellers-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.deals{
+    position: relative;
+    left: 75px;
+    top: 1px;
+    height: 37px;
+    width: 100px;
+}
+
+.deals:hover{
+    outline: solid white 1px;
+}
+
+.todaysdeals{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.mobiles{
+    position: relative;
+    left: 85px;
+    top: 1px;
+    height: 37px;
+    width: 60px;
+}
+
+.mobiles:hover{
+    outline: solid white 1px;
+}
+
+.mobiles-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.prime{
+    position: relative;
+    left: 100px;
+    top: 1px;
+    height: 37px;
+    width: 57px;
+}
+
+.prime:hover{
+    outline: solid white 1px;
+}
+
+.prime-select{
+    position: relative;
+    top: 10px;
+    background-color: #232F3E;
+    border: #232F3E;
+    color: white;
+}
+
+.prime-select:focus{
+    outline: 0px;
+}
+
+.customer{
+    position: relative;
+    left: 110px;
+    top: 1px;
+    height: 37px;
+    width: 122px;
+}
+
+.customer:hover{
+    outline: solid white 1px;
+}
+
+.service{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.electronics{
+    position: relative;
+    left: 120px;
+    top: 1px;
+    height: 37px;
+    width: 80px;
+}
+
+.electronics:hover{
+    outline: solid white 1px;
+}
+
+.electronics-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.fashion{
+    position: relative;
+    left: 130px;
+    top: 1px;
+    height: 37px;
+    width: 60px;
+}
+
+.fashion:hover{
+    outline: solid white 1px;
+}
+
+.fashion-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.new-releases{
+    position: relative;
+    left: 140px;
+    top: 1px;
+    height: 37px;
+    width: 100px;
+}
+
+.new-releases:hover{
+    outline: solid white 1px;
+}
+
+.new-releases-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.home-kitchen{
+    position: relative;
+    left: 150px;
+    top: 1px;
+    height: 37px;
+    width: 120px;
+}
+
+.home-kitchen:hover{
+    outline: solid white 1px;
+}
+
+.home-kitchen-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.amazon-pay{
+    position: relative;
+    left: 160px;
+    top: 1px;
+    height: 37px;
+    width: 90px;
+}
+
+.amazon-pay:hover{
+    outline: solid white 1px;
+}
+
+.amazon-pay-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.computers{
+    position: relative;
+    left: 170px;
+    top: 1px;
+    height: 37px;
+    width: 80px;
+}
+
+.computers:hover{
+    outline: solid white 1px;
+}
+
+.computers-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.beauty-personal-care{
+    position: relative;
+    left: 180px;
+    top: 1px;
+    height: 37px;
+    width: 160px;
+}
+
+.beauty-personal-care:hover{
+    outline: solid white 1px;
+}
+
+.beauty-personal-care-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.books{
+    position: relative;
+    left: 190px;
+    top: 1px;
+    height: 37px;
+    width:50px;
+}
+
+.books:hover{
+    outline: solid white 1px;
+}
+
+.books-span{
+    position: relative;
+    top: 10px;
+    left: 3px;
+    color: white;
+}
+
+.main1{
+    margin-left: 10px;
+    position: absolute;
+    top: 450px;
+    height: 375px;
+    width: 435px;
+    padding: 15px;
+    background-color: rgb(255, 255, 255);
+}
+
+.boat{
+    position: relative;
+    height: 150px;
+    width: 200px;
+}
+
+.boat-img{
+    position: relative;
+    top: 10px;
+    height: 120px;
+    width: 200px;
+}
+
+.boult{
+    position: relative;
+    top: 10px;
+    height: 150px;
+    width: 200px;
+}
+
+.boult-img{
+    position: relative;
+    bottom: 150px;
+    left: 240px;
+    height: 120px;
+    width: 200px;
+}
+
+.noise{
+    position: relative;
+    top: 10px;
+    height: 10px;
+    width: 30px;
+}
+
+.noise-img{
+    position: relative;
+    bottom: 135px;
+    height: 120px;
+    width: 200px;
+}
+
+.zebronics{
+    position: relative;
+    top: 10px;
+    height: 10px;
+    left: 240px;
+    width: 200px;
+}
+
+.zebronics-img{
+    position: relative;
+    bottom: 145px;
+    height: 120px;
+    width: 200px;
+}
+
+.main2{
+    position: absolute;
+    left: 525px;
+    top: 450px;
+    height: 375px;
+    width: 435px;
+    padding: 15px;
+    background-color: rgb(255, 255, 255);
+}
+
+.bedsheet{
+    position: relative;
+    height: 150px;
+    width: 200px;
+}
+
+.bedsheet-img{
+    position: relative;
+    top: 10px;
+    height: 120px;
+    width: 200px;
+}
+
+.bedsheet-span{
+    position: relative;
+    top: 10px;
+    font-weight: lighter;
+}
+
+.vases{
+    position: relative;
+    top: 10px;
+    height: 150px;
+    width: 200px;
+}
+
+.vases-img{
+    position: relative;
+    bottom: 150px;
+    left: 240px;
+    height: 120px;
+    width: 200px;
+}
+
+.vases-span{
+    position: relative;
+    bottom: 150px;
+    left: 240px;
+    font-weight: lighter;
+}
+
+.hs{
+    position: relative;
+    top: 10px;
+    height: 10px;
+    width: 30px;
+}
+
+.hs-img{
+    position: relative;
+    bottom: 135px;
+    height: 120px;
+    width: 200px;
+}
+
+.hs-span{
+    position: relative;
+    bottom: 130px;
+    font-weight: lighter;
+}
+
+.lighting{
+    position: relative;
+    top: 10px;
+    height: 10px;
+    left: 240px;
+    width: 200px;
+}
+
+.lighting-img{
+    position: relative;
+    bottom: 145px;
+    height: 120px;
+    width: 200px;
+}
+
+.lighting-span{
+    position: relative;
+    bottom: 140px;
+}
+
+.main3{
+    margin-right: 10px;
+    position: absolute;
+    right: 0;
+    top: 450px;
+    margin-left: 70px;
+    height: 375px;
+    width: 435px;
+    padding: 15px;
+    background-color: rgb(255, 255, 255);
+}
+
+.cleaning-accessories{
+    position: relative;
+    height: 150px;
+    width: 200px;
+}
+
+.cleaning{
+    position: relative;
+    top: 10px;
+    height: 120px;
+    width: 200px;
+}
+
+.cleaning-span{
+    position: relative;
+    top: 10px;
+    font-weight: lighter;
+}
+
+.tyre-rim{
+    position: relative;
+    top: 10px;
+    height: 150px;
+    width: 200px;
+}
+
+.tyre{
+    position: relative;
+    bottom: 150px;
+    left: 240px;
+    height: 120px;
+    width: 200px;
+}
+
+.tyre-span{
+    position: relative;
+    bottom: 150px;
+    left: 240px;
+    font-weight: lighter;
+}
+
+.helmet{
+    position: relative;
+    top: 10px;
+    height: 10px;
+    width: 30px;
+}
+
+.helmet-img{
+    position: relative;
+    bottom: 135px;
+    height: 120px;
+    width: 200px;
+}
+
+.helmet-span{
+    position: relative;
+    bottom: 130px;
+}
+
+.vaccum{
+    position: relative;
+    top: 10px;
+    height: 10px;
+    left: 240px;
+    width: 200px;
+}
+
+.vaccum-img{
+    position: relative;
+    bottom: 145px;
+    height: 120px;
+    width: 200px;
+}
+
+.vaccum-span{
+    position: relative;
+    bottom: 140px;
+}
+
+.amznbg-img{
+    margin-top: 100px;
+    width: 100%;
+    height: 100vh; 
+    background-image: url(images/amazon-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 450px;
+}
+
+.smoke{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    
+    height: 170vh;
+    background-image: linear-gradient(to top,grey,grey,rgb(100, 100, 100),rgb(66, 62, 62),transparent,transparent);
+}
+
+
+.gaming{
+    position: relative;
+    top: 400px;
+    right: 20px;
+    width: 96vw;
+    height: 340px;
+    background-color: white;
+    align-self: flex-end;
+}
+
+.gaming span a{
+    text-decoration: none;
+    font-weight: lighter;
+    font-size: medium;
+}
+
+.gaming span h2{
+    margin: 10px;
+}
+
+.overflow{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-around;
+    overflow: scroll;
+    overflow-y: hidden;
+    height: 250px;
+    background-color: #ffffff;
+}
+
+.joy{
+    padding: 5px;
+}
+
+.joy-img{
+height: 200px;
+}
+
+.joy-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.keyboard{
+    padding-left: 30px;
+}
+
+.keyboard-img{
+    height: 200px;
+}
+
+.keyboard-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.coolingpad{
+    padding-left: 30px;
+}
+
+.coolingpad-img{
+    height: 200px;
+}
+
+.coolingpad-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.mouse{
+    padding-left: 30px;
+}
+
+.mouse-img{
+height: 200px;
+}
+
+.mouse-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.gta{
+    padding-left: 30px;
+}
+
+.gta-img{   
+height: 200px;
+}
+
+.gta-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.sm2{
+    padding-left: 30px;
+}
+
+.sm2-img{
+    height: 200px;
+}
+
+.sm2-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.wwe{
+    padding-left: 30px;
+}
+
+.wwe-img{
+    height: 200px;
+}
+
+.wwe-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.fc25{
+    padding-left: 30px;
+}
+
+.fc25-img{
+    height: 200px;
+}
+
+.fc25-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.js2{
+    padding-left: 30px;
+}
+
+.js2-img{
+    height: 200px;
+}
+
+.js2-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.ally{
+    padding-left: 30px;
+}
+
+.ally-img{
+    height: 200px;
+}
+
+.ally-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.hpg{
+    padding-left: 30px;
+}
+
+.hpg-img{
+    height: 200px;
+}
+
+.hpg-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.speaker{
+    padding-left: 30px;
+}
+
+.speaker-img{
+    height: 200px;
+}
+
+.speaker-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.mouse2{
+    padding-left: 30px;
+    padding-right: 5px;
+}
+
+.mouse2-img{
+    height: 200px;
+}
+
+.mouse2-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.bgsmoke{
+   display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    
+    height: 125vh;
+    background-image: linear-gradient(to top,rgb(151, 150, 150),rgb(179, 176, 176),rgb(100, 100, 100),rgb(66, 62, 62),transparent,transparent); 
+}
+
+.furniture{
+    position: relative;
+    top: 250px;
+    right: 20px;
+    width: 96vw;
+    height: 340px;
+    background-color: white;
+    align-self: flex-end;
+}
+
+.furniture span a{
+    text-decoration: none;
+    font-weight: lighter;
+    font-size: medium;
+}
+
+.furniture span h2{
+    margin: 10px;
+}
+
+.overflow2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-around;
+    overflow: scroll;
+    overflow-y: hidden;
+    height: 280px;
+    background-color: #ffffff;
+}
+
+.cof1{
+    padding: 5px;
+}
+
+.cof1-img{
+height: 200px;
+}
+
+.cof1-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.dt1{
+    padding-left: 30px;
+}
+
+.dt1-img{
+    height: 200px;
+}
+
+.dt1-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.cof2{
+    padding-left: 30px;
+}
+
+.cof2-img{
+    height: 200px;
+}
+
+.cof2-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.dt2{
+    padding-left: 30px;
+}
+
+.dt2-img{
+    height: 200px;
+}
+
+.dt2-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.ss1{
+    padding-left: 30px;
+}
+
+.ss1-img{
+    height: 200px;
+}
+
+.ss1-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.lr1{
+    padding-left: 30px;
+}
+
+.lr1-img{
+    height: 200px;
+}
+
+.lr1-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.lr2{
+    padding-left: 30px;
+}
+
+.lr2-img{
+    height: 200px;
+}
+
+.lr2-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.br1{
+    padding-left: 30px;
+}
+
+.br1-img{
+    height: 200px;
+}
+
+.br1-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.ho1{
+    padding-left: 30px;
+}
+
+.ho1-img{
+    height: 200px;
+}
+
+.ho1-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.dt3{
+    padding-left: 30px;
+    padding-right: 5px;
+}
+
+.dt3-img{
+    height: 200px;
+}
+
+.dt3-img:hover{
+    box-shadow: 3px 3px 3px #131921 ,-3px 0px 3px #131921;
+}
+
+.smoke2{
+    display: flex;
+    height: 50px;
+    background-color: #ffffff;
+}
+
+.spr{
+    position: relative;
+    left: 600px;
+    top: 15px;
+}
+
+.signin-button{
+    position: relative;
+    left: 285px;
+    top: 70px;
+    width: 260px;
+    height: 27px;
+    background-color: #FFD814;
+    border-radius: 20px;
+    text-align: center;
+    padding-top: 8px;
+}
+
+.signin-button:hover{
+    background-color: #ffc400;
+}
+
+.nc{
+    position: relative;
+    top: 110px;
+    left: 85px;
+    font-size: 14px;
+}
+
+.footer-section{
+    display: flex;
+    height: 130vh;
+    background-color: #FFFFFF;
+}
+
+.btt{
+    position: relative;
+    top: 100px;
+    height: 50px;
+    width: 100vw;
+    background-color: #37475A;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.list-main{
+    position: absolute;
+    top: 1864px;
+    height: 400px;
+    width: 99vw;
+    background-color: #232F3E;
+    color: white;
+}
+
+.list-1{
+    list-style-type: none;
+    margin-top: 50px;
+    margin-left: 220px;
+    width: 120px;
+}
+
+li{
+    margin-top: 8px;
+}
+
+.li1{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li2{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li3{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li4{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li1:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li2:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.li3:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.li4:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.list-2{
+    position: relative;
+    bottom: 210px;
+    left: 250px;
+    list-style-type: none;
+    margin-top: 50px;
+    margin-left: 220px;
+    width: 120px;
+}
+
+li{
+    margin-top: 8px;
+}
+
+.li11{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li12{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li13{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li11:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li12:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.li13:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.list-3{
+    position: relative;
+    bottom: 390px;
+    list-style-type: none;
+    margin-top: 50px;
+    margin-left: 720px;
+    width: 200px;
+}
+
+
+.li111{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li112{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li113{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li111:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li112:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.li113:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.li114{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li114:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li115{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li115:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li116{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li116:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li117{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li117:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li118{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li118:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li119{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li119:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.list-4{
+    position: relative;
+    bottom: 730px;
+    list-style-type: none;
+    margin-top: 50px;
+    margin-left: 1070px;
+    width: 200px;
+}
+
+
+.li1111{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li1112{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+.li1113{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li1111:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li1112:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.li1113:hover{
+    color: #e3e5e8;
+    text-decoration: underline;
+}
+
+.li1114{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li1114:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li1115{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li1115:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.li1116{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+
+
+.li1116:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.list-4 li a{
+    color: #e3e5e8;
+    text-decoration: none;
+}
+.list-4 li a:hover{
+    text-decoration: underline;
+    color: #e3e5e8;
+}
+
+.list-amazon{
+    position: absolute;
+    top: 2264px;
+    height: 110px;
+    width: 99vw;
+    background-color: #232F3E;
+    color: white;
+    outline: solid 2px #2E3A48;
+}
+
+
+.amznfoot{
+    position: relative;
+    top: 30px;
+    left: 550px;
+    height: 40px;
+    width: 100px;
+}
+
+.select-lang{
+    position: relative;
+    bottom: 20px;
+    left: 730px;
+    height: 30px;
+    width: 130px;
+    border: solid 1px #91969D;
+    border-radius: 3px;
+}
+
+.lang-img{
+    position: relative;
+    top: 5px;
+    left: 10px;
+    height: 20px;
+}
+
+.bottom-select{
+    position: relative;
+    top: 0px;
+    left: 15px;
+    background-color: #232F3E;
+    color: #c9cbcd;
+    border: #232F3E solid 1px;
+    outline: solid 1px #232F3E;
+}
+
+.india{
+    position: relative;
+    bottom: 51px;
+    left: 870px;
+    height: 30px;
+    width: 130px;
+    border: solid 1px #91969D;
+    border-radius: 3px;
+    color: #c9cbcd;
+}
+
+
+.indian-slag-img{
+    position: relative;
+    top: 5px;
+    left: 10px;
+    height: 10px;
+}
+
+.country{
+    position: relative;
+    top: 5px;
+    left: 15px;
+    color: #c9cbcd;
+}
+
+.list-last{
+    position: absolute;
+    top: 2375px;
+    background-color: #131A22;
+    height: 255px;
+    width: 99vw;
+}
+
+.list-section ul li a{
+    color: #8c9297;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.list-section ul li a:hover{
+    text-decoration: underline;
+    color: #8c9297;
+}
+
+
+.list-section ul li a h4:hover{
+    text-decoration: underline;
+    color: white;
+}
+
+.fl1{
+    list-style-type: none;
+    margin-left: 230px;
+    margin-top: 30px;
+    width: 90px;
+    line-height: 13px;
+}
+
+.fl2{
+    position: relative;
+    bottom: 125px;
+    left: 200px;
+    list-style-type: none;
+    margin-left: 230px;
+    margin-top: 30px;
+    width: 140px;
+    line-height: 13px;
+}
+
+.fl3{
+    position: absolute;
+    bottom: 105px;
+    left: 400px;
+    list-style-type: none;
+    margin-left: 230px;
+    margin-top: 30px;
+    width: 100px;
+    line-height: 13px;
+}
+
+.fl4{
+    position: absolute;
+    bottom: 115px;
+    left: 575px;
+    list-style-type: none;
+    margin-left: 230px;
+    margin-top: 30px;
+    width: 140px;
+    line-height: 13px;
+}
+
+.a1{
+    position: absolute;
+    bottom: 50px;
+    left: 600px;
+    text-decoration: none;
+}
+
+.a1:hover{
+    text-decoration: underline;
+    color: #dbdad4;
+}
+
+.a2{
+    position: absolute;
+    bottom: 50px;
+    left: 760px;
+    text-decoration: none;
+}
+
+.a2:hover{
+    text-decoration: underline;
+    color:  #dbdad4;
+}
+
+.a3{
+    position: absolute;
+    bottom: 50px;
+    left: 860px;
+    text-decoration: none;
+}
+
+.a3:hover{
+    text-decoration: underline;
+    color:  #dbdad4;
+}
+
+.a4{
+    position: absolute;
+    bottom: 35px;
+    left: 650px;
+    text-decoration: none;
+}
+
+.a4:hover{
+    text-decoration: underline;
+    color: #dbdad4;
+}
